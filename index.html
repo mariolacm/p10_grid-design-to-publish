@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>p10_grid</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html{
+            font-size: 16px;
+        }
+        h1,p,h2, ul, li {
+            font-size: 1em;
+            font-family: Helvetica, sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 500;
+            font-style: normal;
+        }
+
+        #container_grid {
+            width: 100%; 
+            max-width: 1200px; 
+            min-height: 100vh; 
+            margin: 0 auto; 
+            padding: 3em 4em; 
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+            gap: 1em;
+        }
+        header {
+            display: contents;
+        }
+        img {
+            width: 100%;
+            object-fit: cover;
+        }
+        header h1{
+            display: grid;
+            grid-column: 2 / 3;
+            grid-row: 1 / 2;
+            align-items: center;
+            font-size: 1.5em;
+
+        }
+        header h2{
+            grid-column: 3 / 4;
+            grid-row: 1 / 2;
+            display: grid;
+            align-items: center;
+            font-size: 1.2em;
+        }
+        .col1 {
+            grid-column: 1 / 2;
+            grid-row: 6 / 9;
+        }
+        #col-img {
+            grid-column: 1 / 4;
+            grid-row: 2 / 6;
+        }
+        .col2 {
+            grid-column: 2 / 3;
+            grid-row: 6 / 9;
+        }
+        .col3 {
+            grid-column: 3 / 4;
+            grid-row: 6 / 9;
+        }
+        .col1 ul {
+            list-style-position: inside;
+            padding-left: 0;
+            margin-left: 0;
+        }
+
+        .footer {
+            display: contents;
+        }
+        .footer h1 {
+            grid-column: 1 / 2;
+            grid-row: 9 / 10;
+            text-align: end;
+            font-size: 1em;
+        }
+        .footer h2 {
+            grid-column: 2 / 4;
+            grid-row: 9 / 10;
+            text-align: end;
+            font-size: 1em;
+        }
+    </style>
+</head>
+<body>
+    <div id="container_grid">
+        <header>
+            <h1>Rollets d'anís.
+                La recepta de tota la vida</h1>
+            <h2>Els rollets d'anís són un dolç típic d'Alcoi i de les nostres taules de Nadal. Es preparen a les cases d'ací de generació en generació, i el seu aroma d'anís i de llimona anuncia que les festes ja han arribat.</h2>
+        </header>
+        <div class="col1">
+            <p>Ingredients (unes 30 unitats):</p>
+            <ul>
+                <li>250 g de farina</li>
+                <li>75 ml d'oli d'oliva suau</li>
+                <li>75 ml d'anís sec</li>
+                <li>75 g de sucre, més un poc extra per a espolsar</li>
+                <li>1 sobre doble de gasificant (llevat químic)</li>
+                <li>Ratlladura d'1 llimona o d'1 llima</li>
+            </ul>
+        </div>
+        <div class="col-img" id="col-img">
+            <img src="rollos.JPG" alt="Rollos de navidad">
+        </div>
+        <div class="col2">         
+            <p>1. La mescla base.Posa en un bol gran l'anís, l'oli d'oliva i el sucre. Bat-ho bé amb unes varetes o amb una forquilla durant un parell de minuts, fins que el sucre s'haja integrat i la mescla quede ben lligada i uniforme.</p>
+            <p>2. La massa. Afig-hi la ratlladura de llimona i el gasificant, i remena-ho. Tot seguit, tira-hi la farina a poquet a poquet, mentre vas pastant amb les mans. No tingues pressa: la massa ha de quedar suau i manejable, que no s'apegue als dits. Si veus que està massa humida, afig-hi una miqueta més de farina; si està massa seca, una gota d'oli.</p>
+        </div>
+        <div class="col3">
+            <p>3. El formatge dels rollets. Divideix la massa en dos parts i fes-ne cilindres llargs. Talla'ls en porcions xicotetes, de la grandària d'una nou. Estira cada porció fins a fer un cordó fi i dona-li forma de rollet, tancant les puntes l'una sobre l'altra (o creua-les pels extrems).</p>
+            <p>4. L'acabat i el forn. Pinta els rollets amb un poc d'aigua o de beguda vegetal i espolsa-hi sucre per damunt. Fica'ls a la safata amb paper de forn i cou-los uns 20 minuts a 180 °C. Vigila'ls cap al final perquè no es torren massa: han de quedar dorats, no foscos. </p>
+        </div>
+        <div class="footer">
+            <h1>©  Rollets d'anís</h1>
+            <h2>Rollets d'anís.
+            Receptes d'ací, de tota la vida</h2>
+        </div>
+    </div>
+</body>
+</html>
